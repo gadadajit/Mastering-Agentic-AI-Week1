@@ -1,0 +1,8 @@
+ticker,asset_name,asset_type,quantity,avg_cost,current_price,market_value,risk_class
+NVDA,NVIDIA Corp,Stock,40,95.00,140.00,,
+MSFT,Microsoft Corp,Stock,15,310.00,420.00,,
+AAPL,Apple Inc,Stock,20,150.00,225.00,4500.00,
+SOXX,iShares Semiconductor ETF,ETF,10,180.00,220.00,,
+IGV,iShares Expanded Tech-Software ETF,ETF,5,80.00,95.00,,
+IAUM,iShares Gold Trust Micro,ETF,100,20.00,26.00,,
+JNJ,Johnson & Johnson,Stock,10,150.00,155.00,,Low
